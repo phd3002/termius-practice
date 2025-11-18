@@ -1,0 +1,6 @@
+# Files da bien dich
+*.class
+
+# Files log va PID
+*.log
+*.pid

@@ -1,0 +1,11 @@
+#!/bin/bash
+
+
+echo "Wello Horld!"
+
+#create a variable
+
+USERNAME="phd"
+echo "こんばんは $USERNAME"
+
+echo "今$(date)です"
